@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**zkteco-xteam/zkteco-xteam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🧠 ZKTeco BrainScape Lab
 
-Here are some ideas to get you started:
+**Cross-Platform Brain-Computer Interface (BCI) SDK & Open Developer Ecosystem**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Website](https://img.shields.io/badge/Website-zkteco.com-2563EB?style=for-the-badge)](https://www.zkteco.com)
+[![Starter Kit](https://img.shields.io/badge/Starter_Kit-15_Platforms-16A34A?style=for-the-badge)](https://github.com/zkteco-xteam/zkbrain-starter)
+[![SDK](https://img.shields.io/badge/ZKBrain_SDK-v1.2.1-7C3AED?style=for-the-badge)](https://github.com/zkteco-xteam/zkbrain-starter/blob/main/CHANGELOG.md)
+
+</div>
+
+---
+
+### 🚀 About Us / 关于我们
+
+**ZKTeco BrainScape Lab**（熵基科技脑机接口实验室）致力于打造工业级、跨平台的非侵入式脑机接口（BCI）硬件与全栈软件开发生态，面向专注力训练、睡眠健康、认知科研、XR 意念交互与 AIoT 边缘疲劳预警等商业场景，提供开箱即用的 SDK 与多端脚手架。
+
+### 🌟 Featured Repository / 核心开源套件
+
+- **[`zkbrain-starter`](https://github.com/zkteco-xteam/zkbrain-starter)** — 覆盖 **15 大主流生态** 的官方脑机接口脚手架套件（全端支持 **中文 / EN 实时切换**、统一 4x3 全波段看板与 4 步云端体验中心）：
+  - **Mobile Native**：Android Compose · Android Native · iOS SwiftUI · HarmonyOS Next (Bytecode HAR)
+  - **Cross-Platform & Web**：Flutter · React Native · uni-app · WeChat MiniProgram · Web Bluetooth (TS)
+  - **Desktop & XR**：Windows Desktop (C# / Python + `zkbrain_sec.dll`) · Electron · Unity 3D / XR
+  - **Research & AIoT**：Python Research (EDF+ / PSD) · Raspberry Pi Gateway · ESP32 MCU
+
+### 📬 Contact / 技术支持
+
+- Official Website: [https://www.zkteco.com](https://www.zkteco.com)
+- Issues & Feedback: [zkbrain-starter/issues](https://github.com/zkteco-xteam/zkbrain-starter/issues)
+- Security Policy: [SECURITY.md](https://github.com/zkteco-xteam/zkbrain-starter/blob/main/SECURITY.md)
