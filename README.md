@@ -12,9 +12,11 @@
 
 ---
 
-### 🚀 About Us / 关于我们
+🚀 About Us
 
-**ZKTeco BrainScape Lab**（熵基科技脑机接口实验室）致力于打造工业级、跨平台的非侵入式脑机接口（BCI）硬件与全栈软件开发生态，面向专注力训练、睡眠健康、认知科研、XR 意念交互与 AIoT 边缘疲劳预警等商业场景，提供开箱即用的 SDK 与多端脚手架。
+ZKTeco BrainScape Lab builds industrial-grade, cross-platform non-invasive Brain-Computer Interface (BCI) hardware and full-stack software ecosystems. We provide production-ready SDKs and multi-platform starter kits for attention training, sleep wellness, cognitive research, XR neuro-interaction, and AIoT edge fatigue monitoring.
+
+关于我们：ZKTeco BrainScape Lab（熵基科技脑机接口实验室）致力于打造工业级、跨平台非侵入式脑机接口（BCI）硬件与全栈软件生态，覆盖专注力训练、睡眠健康、认知科研、XR 交互与 AIoT 边缘预警等商业场景。
 
 ### 🌟 Featured Repository / 核心开源套件
 
